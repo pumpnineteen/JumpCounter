@@ -1,4 +1,4 @@
-## Interface: 11507, 50501, 110200
+## Interface: 11507, 50501, 110205
 ## Title: Jump Counter
 ## Notes: Displays how many times you have jumped.
 ## Notes-frFR: Affiche combien de sauts vous avez fait.
