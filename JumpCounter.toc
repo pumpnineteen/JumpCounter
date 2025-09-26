@@ -1,0 +1,23 @@
+## Interface: 11507, 40402, 50500, 110107
+## Title: Jump Counter
+## Notes: Displays how many times you have jumped.
+## Notes-frFR: Affiche combien de sauts vous avez fait.
+## Notes-koKR: 당신이 얼마나 많이 점프했는지 보여줍니다.
+## Author: renchap, durcyn, pump
+## Version: 3.0
+## OptionalDeps: Ace3, LibDataBroker-1.1
+## SavedVariables: JumpCounterDB
+
+
+#@no-lib-strip@
+#Libs\LibStub\LibStub.lua
+#Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+#Libs\AceAddon-3.0\AceAddon-3.0.xml
+#Libs\AceConsole-3.0\AceConsole-3.0.xml
+#Libs\AceHook-3.0\AceHook-3.0.xml
+#Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+#Libs\LibDBIcon-1.0\lib.xml
+#@end-no-lib-strip@
+
+locale.lua
+JumpCounter.lua
